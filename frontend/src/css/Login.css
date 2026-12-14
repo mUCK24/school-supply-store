@@ -1,0 +1,23 @@
+.login-page{
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.login-page .login-card{
+    width: 100%;
+    max-width: 420px;
+    background-color: #fff;
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    border-radius: 5px;
+    padding: 25px;
+    font-size: 1.1rem;
+}
+.navbar .account{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 10px;
+    white-space: nowrap;
+}
